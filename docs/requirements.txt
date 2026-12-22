@@ -2,7 +2,7 @@ python-dateutil
 pygit2
 requests
 Sphinx==8.2.3
-docutils==0.21.2
+docutils==0.23.1
 breathe==4.36.0
 sphinx-js==5.0.2
 markupsafe==3.0.3
